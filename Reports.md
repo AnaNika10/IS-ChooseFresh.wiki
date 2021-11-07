@@ -5,7 +5,7 @@ Here you can find weekly reports:
 **Nikola Stanojević, 1066/2021**
 <br><br>
 Done this week:
- - Added use cases for user_registration, user_login, supplier_registration, user_delete, supplier_contract_termination and update_user_profile
+ - Added use cases for user registration, user login, supplier registration, user delete, supplier contract termination and update user profile
 
 Plans for next week:
  - Add diagrams and use cases that might be missing and finalize system analysis
