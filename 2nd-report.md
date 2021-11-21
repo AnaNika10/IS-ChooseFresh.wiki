@@ -3,7 +3,7 @@
 **Nikola Stanojević, 1066/2021**
 <br><br>
 Done this week:
- - Updated use cases about wokring with user profiles and supplier registration
+ - Updated use cases about working with user profiles and supplier registration
  - Updated supplier contract termination use cases
  - Added activity diagrams for account, supplier registration and contract termination use cases 
  - Fixed minor inconsistencies 
