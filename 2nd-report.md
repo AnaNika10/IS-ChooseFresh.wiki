@@ -12,11 +12,13 @@ Plans for next week:
 **Milica Radojičić, 1043/2021**
 <br><br>
 Done this week:
- - text
-
+ - Updated use cases about meal plan and updated activity diagrams so that they use swimlanes
+ - Added use case for employee registration and deleting user account by administrator
+ - Combined use case diagrams for user accounts in one picture
+ - Added state diagram for package
 
 Plans for next week:
- - text
+ - Work on database model
 <br><br>
 
 **Marija Lakić, 1059/2021**
