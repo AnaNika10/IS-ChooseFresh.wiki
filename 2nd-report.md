@@ -24,10 +24,13 @@ Plans for next week:
 **Marija Lakić, 1059/2021**
 <br><br>
 Done this week:
- - text
+ - Added DFD
+ - Updated system analysis, added administrator
+ - Added sequence diagram and use case diagram for section Package Delivery to the Customer
+ - Fixed minor inconsistencies 
 
 Plans for next week:
- - text
+ - Work on database model
 <br><br>
 
 **Ana Nikačević, 1076/2021**
