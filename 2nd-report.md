@@ -3,10 +3,13 @@
 **Nikola Stanojević, 1066/2021**
 <br><br>
 Done this week:
- - text
+ - Updated use cases about meal plan and updated activity diagrams so that they use swimlanes
+ - Updated supplier contract termination use cases
+ - Added activity diagrams for account, supplier registration and contract termination use cases 
+ - Fixed minor inconsistencies 
 
 Plans for next week:
- - text
+ - Work on database model
 <br><br>
 
 **Milica Radojičić, 1043/2021**
