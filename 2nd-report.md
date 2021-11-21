@@ -33,7 +33,11 @@ Plans for next week:
 **Ana Nikačević, 1076/2021**
 <br><br>
 Done this week:
- - text
+ - Updated order placement for groceries use case and its activity diagram
+ - Split supplier registration into 2 use cases: supplier registration and supplier employment
+ - Added use case for changing supplier's offer and its activity diagram
+ - Updated supplier contract termination use cases
+ - Added sequence diagram for receiving groceries and use case diagram for the supplier
 
 Plans for next week:
- - text
+ - Work on database model
