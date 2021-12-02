@@ -36,7 +36,7 @@ Plans for next week:
 **Ana Nikačević, 1076/2021**
 <br><br>
 Done this week:
- - text
+ - Excused absence
 
 Plans for next week:
- - text
+ - Work on system architecture
