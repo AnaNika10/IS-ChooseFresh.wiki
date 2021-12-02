@@ -27,10 +27,12 @@ Plans for next week:
 **Marija Lakić, 1059/2021**
 <br><br>
 Done this week:
- - text
+ - Fixed minor errors from last task
+ - Replaced sequence diagrams with BPMNs
+ - Added description for classes Dostavljanje paketa, Namirnica and Nabavka
 
 Plans for next week:
- - text
+ - Work on system architecture
 <br><br>
 
 **Ana Nikačević, 1076/2021**
