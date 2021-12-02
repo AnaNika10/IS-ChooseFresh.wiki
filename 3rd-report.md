@@ -3,10 +3,13 @@
 **Nikola Stanojević, 1066/2021**
 <br><br>
 Done this week:
- - text
+ - Merge two use cases of supplier account deletion into one
+ - Fixed small errors from previous week
+ - Added description for classes Zaposleni, Snabdevač and Ugovor in database
+ - Drew a class diagram for database
 
 Plans for next week:
- - text
+ - Work on system architecture
 <br><br>
 
 **Milica Radojičić, 1043/2021**
