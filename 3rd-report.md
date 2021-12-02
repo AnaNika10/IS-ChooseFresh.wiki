@@ -12,11 +12,16 @@ Plans for next week:
 **Milica Radojičić, 1043/2021**
 <br><br>
 Done this week:
- - text
+ - Updated use case for deleting user account so that administrator only deletes employee account
+ - Updated state diagram for package
+ - Updated use case for updating client profile and registering client
+ - Changed document structure
+ - Added description for classes Klijent, Recept and Porudžbina in database
+
 
 
 Plans for next week:
- - text
+ - Work on system architecture
 <br><br>
 
 **Marija Lakić, 1059/2021**
