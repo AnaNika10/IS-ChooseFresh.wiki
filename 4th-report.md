@@ -3,10 +3,10 @@
 **Nikola Stanojević, 1066/2021**
 <br><br>
 Done this week:
- - text
+ - added description for client controller as part of the system's architecture
 
 Plans for next week:
- - text
+ - work on the user interface proposition
 <br><br>
 
 **Milica Radojičić, 1043/2021**
