@@ -1,22 +1,22 @@
-<h1> 03.12. - 12.12. </h1>
+<h1> 03.12. - 14.12. </h1>
 
 **Nikola Stanojević, 1066/2021**
 <br><br>
 Done this week:
- - added description for client controller as part of the system's architecture
+ - Added description for client controller as part of the system's architecture
 
 Plans for next week:
- - work on the user interface proposition
+ - Work on the user interface proposition
 <br><br>
 
 **Milica Radojičić, 1043/2021**
 <br><br>
 Done this week:
- - text
+ - Added description for server component and data layer in system architecture
 
 
 Plans for next week:
- - text
+ - Work on user interface proposition
 <br><br>
 
 **Marija Lakić, 1059/2021**
