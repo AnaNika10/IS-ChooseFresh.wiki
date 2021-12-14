@@ -31,7 +31,7 @@ Plans for next week:
 **Ana Nikačević, 1076/2021**
 <br><br>
 Done this week:
- - text
+ - Made component diagram and deployment diagram
 
 Plans for next week:
- - text
+ - Work on the user interface proposition
