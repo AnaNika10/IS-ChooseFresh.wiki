@@ -22,10 +22,10 @@ Plans for next week:
 **Marija Lakić, 1059/2021**
 <br><br>
 Done this week:
- - text
+ - Added architecture description and characteristics
 
 Plans for next week:
- - text
+ - Work on the user interface proposition
 <br><br>
 
 **Ana Nikačević, 1076/2021**
