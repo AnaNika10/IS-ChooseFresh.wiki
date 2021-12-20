@@ -22,10 +22,11 @@ Plans for next week:
 **Marija Lakić, 1059/2021**
 <br><br>
 Done this week:
- - text
+ - Created UI for client registration, log in and deleting client's account
+ - Added descriptions and images for previously mentioned UI
 
 Plans for next week:
- - text
+ - Create prototype based on created UI for use cases: client registration, log in and delete account
 <br><br>
 
 **Ana Nikačević, 1076/2021**
