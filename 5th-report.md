@@ -35,7 +35,9 @@ Plans for next week:
 **Ana Nikačević, 1076/2021**
 <br><br>
 Done this week:
- - text
+ - Created UI that deliverymen use on a phone
+ - Updated uc diagrams for the supplier and for delivering package to customer
+ - Changed uc for scheduling deliveries and added sequence diagram for it
 
 Plans for next week:
- - text
+ - Add prototype based on created UI for the deliverymen 
