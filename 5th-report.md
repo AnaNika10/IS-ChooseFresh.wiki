@@ -12,11 +12,14 @@ Plans for next week:
 **Milica Radojičić, 1043/2021**
 <br><br>
 Done this week:
- - text
+ - Created UI for client home page, updating client profile and updating meal plan
+ - Created prototype for these elements, that will be added later on as a link when everyone finishes their part of prototype
+ - Added description and image for each UI screen
+ - Updated details for certain use cases and updated document structure
 
 
 Plans for next week:
- - text
+ - Add prototype to document
 <br><br>
 
 **Marija Lakić, 1059/2021**
