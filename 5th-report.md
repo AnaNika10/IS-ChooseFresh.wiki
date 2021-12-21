@@ -3,10 +3,11 @@
 **Nikola Stanojević, 1066/2021**
 <br><br>
 Done this week:
- - text
+ - Created UI for client ordering process, updating groceries by supplier and applying to become a supplier
 
 Plans for next week:
- - text
+ - Create prototype for these elements
+ - Add descriptions and images to pdf for previously mentioned UI
 <br><br>
 
 **Milica Radojičić, 1043/2021**
@@ -35,9 +36,7 @@ Plans for next week:
 **Ana Nikačević, 1076/2021**
 <br><br>
 Done this week:
- - Created UI that deliverymen use on a phone
- - Updated uc diagrams for the supplier and for delivering package to customer
- - Changed uc for scheduling deliveries and added sequence diagram for it
+ - text
 
 Plans for next week:
- - Add prototype based on created UI for the deliverymen 
+ - text
