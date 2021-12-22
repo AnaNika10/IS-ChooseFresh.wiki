@@ -24,6 +24,7 @@ Plans for next week:
 Done this week:
  - Added time of packaging in _Pakovanje porudžbina_ use case additional info
  - Created prototype for use cases: client registration, log in and delete account 
+ - Updated use case _Dostava paketa_
 
 Plans for next week:
  - text
