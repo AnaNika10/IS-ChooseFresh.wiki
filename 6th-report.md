@@ -22,7 +22,7 @@ Plans for next week:
 **Marija Lakić, 1059/2021**
 <br><br>
 Done this week:
- - Added time of packaging in _Pakovanje paketa_ use case additional info
+ - Added time of packaging in _Pakovanje porudžbina_ use case additional info
 
 Plans for next week:
  - text
