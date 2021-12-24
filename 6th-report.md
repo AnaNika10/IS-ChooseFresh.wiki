@@ -34,7 +34,8 @@ Plans for next week:
 **Ana Nikačević, 1076/2021**
 <br><br>
 Done this week:
- - text
+ - Updated uc scheduling deliveries and the sequence diagram
+ - Created prototype that shows UI for the deliverymen
 
 Plans for next week:
  - /
