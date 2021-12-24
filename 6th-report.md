@@ -28,7 +28,7 @@ Done this week:
  - Updated use case _Dostava paketa_
 
 Plans for next week:
- - text
+ - /
 <br><br>
 
 **Ana Nikačević, 1076/2021**
