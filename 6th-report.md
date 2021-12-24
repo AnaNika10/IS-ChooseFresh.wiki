@@ -6,17 +6,18 @@ Done this week:
  - text
 
 Plans for next week:
- - text
+ - /
 <br><br>
 
 **Milica Radojičić, 1043/2021**
 <br><br>
 Done this week:
- - text
+ - Added prototype to document, both Figma link and videos in section Prototype
+ - Made small changes for better understanding of document
 
 
 Plans for next week:
- - text
+ - /
 <br><br>
 
 **Marija Lakić, 1059/2021**
@@ -36,4 +37,4 @@ Done this week:
  - text
 
 Plans for next week:
- - text
+ - /
