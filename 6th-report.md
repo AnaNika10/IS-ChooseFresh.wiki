@@ -3,7 +3,9 @@
 **Nikola Stanojević, 1066/2021**
 <br><br>
 Done this week:
- - text
+ - Added UI pictures and descriptions for supplier application, selection of meal plan and supplier's groceries update
+ - Created prototype for selecting meal plan
+ - Fixed minor errors in pdf
 
 Plans for next week:
  - /
